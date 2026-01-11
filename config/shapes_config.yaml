@@ -1,0 +1,27 @@
+# Diccionario de nomenclatura basado en shapez.io
+
+# Mapeo de letras mayúsculas a tipos de forma
+codigos_formas:
+  C: Circle
+  R: Rectangle
+  W: Windmill
+  S: Star
+
+# Mapeo de letras minúsculas a colores
+codigos_colores:
+  r: Red
+  g: Green
+  b: Blue
+  y: Yellow
+  p: Purple
+  c: Cyan
+  u: Uncolored
+  w: White
+
+# Reglas estructurales de la cadena de texto
+reglas:
+  separador_capas: ":"        # "Layers are separated via :"
+  cuadrante_vacio: "--"       # "If the quadrant is empty, -- is used"
+  max_capas: 4                # "up to 4 layers"
+  cuadrantes_por_capa: 4      # "each layers consists of 4 quadrants"
+  orden_cuadrantes: "Horario, empezando arriba-derecha"

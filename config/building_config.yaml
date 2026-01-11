@@ -1,0 +1,18 @@
+apilador:
+  elementosPorSegundo: 0.5
+cinta transportadora:
+  elementosPorSegundo: 6.0
+cortador:
+  elementosPorSegundo: 1.0
+equilibrador:
+  elementosPorSegundo: 12.0
+extractor:
+  elementosPorSegundo: 1.2
+mezclador del colores:
+  elementosPorSegundo: 0.6
+pintor:
+  elementosPorSegundo: 0.5
+rotador:
+  elementosPorSegundo: 8.0
+tunel:
+  elementosPorSegundo: 6.0

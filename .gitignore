@@ -1,0 +1,7 @@
+/temp
+/views/__pycache__
+/functions/__pycache__
+/logs
+/.vscode
+/.venv
+/test.py
